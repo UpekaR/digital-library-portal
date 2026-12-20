@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Library Tasks</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<header>
+			<h1>Digital Library Portal</h1>
+			<nav>
+				<a href="index.html">Home</a>
+				<a href="profile.html">Profile</a>
+				<a href="tasks.html">Tasks</a>
+				<a href="about.html">About</a>
+			</nav>
+		</header>
+
+		<main>
+			<h2>Practical Tasks - Set D</h2>
+
+			<section class="task-navigation">
+				<h3>Select a Task</h3>
+
+				<a href="#task1">Task 1</a>
+				<a href="#task2">Task 2</a>
+				<a href="#task3">Task 3</a>
+				<a href="#task4">Task 4</a>
+				<a href="#task5">Task 5</a>
+				<a href="#task6">Task 6</a>
+				<a href="#task7">Task 7</a>
+				<a href="#task8">Task 8</a>
+				<a href="#task9">Task 9</a>
+				<a href="#task10">Task 10</a>
+				<a href="#task11">Task 11</a>
+				<a href="#task12">Task 12</a>
+				<a href="#task13">Task 13</a>
+				<a href="#task14">Task 14</a>
+				<a href="#task15">Task 15</a>
+				<a href="#task16">Task 16</a>
+				<a href="#task17">Task 17</a>
+				<a href="#task18">Task 18</a>
+				<a href="#task19">Task 19</a>
+				<a href="#task20">Task 20</a>
+				<a href="#task21">Task 21</a>
+				<a href="#task22">Task 22</a>
+				<a href="#task23">Task 23</a>
+				<a href="#task24">Task 24</a>
+				<a href="#task25">Task 25</a>
+				<a href="#task26">Task 26</a>
+				<a href="#task27">Task 27</a>
+				<a href="#task28">Task 28</a>
+				<a href="#task29">Task 29</a>
+				<a href="#task30">Task 30</a>
+			</section>
+
+			<!-- Tasks 1-6: String Manipulation -->
+
+			<section id="task1" class="task">
+				<h3>Task 1 - Reverse Book Title</h3>
+
+				<p>Enter a book title to display it in reverse order.</p>
+
+				<label for="title1">Book title:</label>
+				<input type="text" id="title1" />
+
+				<button onclick="reverseTitle()" title="Reverse the book title">
+					Reverse
+				</button>
+
+				<p id="result1"></p>
+			</section>
+
+			<section id="task2" class="task">
+				<h3>Task 2 - Extract Characters</h3>
+
+				<p>Extract the first, third and last characters from a book title.</p>
+
+				<label for="title2">Book title:</label>
+				<input type="text" id="title2" />
+
+				<button onclick="extractCharacters()">Extract</button>
+
+				<p id="result2"></p>
+			</section>
+
+			<section id="task3" class="task">
+				<h3>Task 3 - Find the Longest Word</h3>
+
+				<p>Find the longest word in a book description.</p>
+
+				<label for="description3">Book description:</label>
+				<textarea id="description3"></textarea>
+
+				<button onclick="findLongestWord()">Find</button>
+
+				<p id="result3"></p>
+			</section>
+
+			<section id="task4" class="task">
+				<h3>Task 4 - Convert to Lowercase</h3>
+
+				<p>Convert a book title into lowercase.</p>
+
+				<label for="title4">Book title:</label>
+				<input type="text" id="title4" />
+
+				<button onclick="convertLowercase()">Convert</button>
+
+				<p id="result4"></p>
+			</section>
+
+			<section id="task5" class="task">
+				<h3>Task 5 - Replace Author Name</h3>
+
+				<p>Replace a selected author name in a book description.</p>
+
+				<label for="description5">Book description:</label>
+				<textarea id="description5"></textarea>
+
+				<label for="oldAuthor">Current author:</label>
+				<input type="text" id="oldAuthor" />
+
+				<label for="newAuthor">New author:</label>
+				<input type="text" id="newAuthor" />
+
+				<button onclick="replaceAuthor()">Replace</button>
+
+				<p id="result5"></p>
+			</section>
+
+			<section id="task6" class="task">
+				<h3>Task 6 - Count Words and Special Symbols</h3>
+
+				<p>
+					Count the number of words and special symbols in a book description.
+				</p>
+
+				<label for="description6">Book description:</label>
+				<textarea id="description6"></textarea>
+
+				<button onclick="countWordsAndSymbols()">Count</button>
+
+				<p id="result6"></p>
+			</section>
+
+			<!-- Tasks 7-14: Arrays and Array Methods -->
+
+			<section id="task7" class="task">
+				<h3>Task 7 - Display Book Collection</h3>
+
+				<p>Display an array containing six book titles.</p>
+
+				<button onclick="displayBooks()">Display Books</button>
+
+				<ul id="result7"></ul>
+			</section>
+
+			<section id="task8" class="task">
+				<h3>Task 8 - Display the Fourth Book</h3>
+
+				<p>Display the fourth book from the array.</p>
+
+				<button onclick="displayFourthBook()">Display Book</button>
+
+				<p id="result8"></p>
+			</section>
+
+			<section id="task9" class="task">
+				<h3>Task 9 - Enter Book Titles</h3>
+
+				<p>
+					Enter book titles using popup inputs and display the last entered
+					book.
+				</p>
+
+				<button onclick="enterBooks()">Enter Books</button>
+
+				<p id="result9"></p>
+			</section>
+
+			<section id="task10" class="task">
+				<h3>Task 10 - Find Book Index</h3>
+
+				<p>Find the index of a selected book title.</p>
+
+				<label for="title10">Book title:</label>
+				<input type="text" id="title10" />
+
+				<button onclick="findBookIndex()">Find Index</button>
+
+				<p id="result10"></p>
+			</section>
+
+			<section id="task11" class="task">
+				<h3>Task 11 - Convert Book Titles to Uppercase</h3>
+
+				<p>Convert all book titles to uppercase using map().</p>
+
+				<button onclick="uppercaseBooks()">Convert to Uppercase</button>
+
+				<ul id="result11"></ul>
+			</section>
+
+			<section id="task12" class="task">
+				<h3>Task 12 - Remove Duplicate Book Titles</h3>
+
+				<p>Remove duplicate book titles from the collection.</p>
+
+				<button onclick="removeDuplicates()">Remove Duplicates</button>
+
+				<p id="original12"></p>
+				<p id="result12"></p>
+			</section>
+
+			<section id="task13" class="task">
+				<h3>Task 13 - Remove an Unavailable Book</h3>
+
+				<p>Remove an unavailable book from the collection using splice().</p>
+
+				<label for="title13">Book title:</label>
+				<input type="text" id="title13" />
+
+				<button onclick="removeBook()">Remove Book</button>
+
+				<p id="result13"></p>
+			</section>
+
+			<section id="task14" class="task">
+				<h3>Task 14 - Insert a New Book</h3>
+
+				<p>Insert a newly acquired book into the collection using splice().</p>
+
+				<label for="title14">New book title:</label>
+				<input type="text" id="title14" />
+
+				<label for="position14">Position (1-7):</label>
+				<input type="number" id="position14" min="1" max="7" />
+
+				<button onclick="insertBook()">Insert Book</button>
+
+				<p id="result14"></p>
+			</section>
+
+			<!-- Tasks 15-19: Functions and Calculations -->
+
+			<section id="task15" class="task">
+				<h3>Task 15 - Library Fine Calculator</h3>
+
+				<p>Calculate library fines using four arithmetic operations.</p>
+
+				<label for="number15a">First value:</label>
+				<input type="number" id="number15a" step="any" />
+
+				<label for="number15b">Second value:</label>
+				<input type="number" id="number15b" step="any" />
+
+				<label for="operation15">Operation:</label>
+				<select id="operation15">
+					<option value="+">Addition (+)</option>
+					<option value="-">Subtraction (-)</option>
+					<option value="*">Multiplication (*)</option>
+					<option value="/">Division (/)</option>
+				</select>
+
+				<button
+					onclick="calculateFine()"
+					title="Calculate using the selected operation"
+				>
+					Calculate
+				</button>
+
+				<p id="result15"></p>
+			</section>
+
+			<section id="task16" class="task">
+				<h3>Task 16 - Calculate Borrowing Fee</h3>
+
+				<p>Calculate the borrowing fee based on the number of days.</p>
+
+				<p>Borrowing fee per day: €0.50</p>
+
+				<label for="days16">Number of days:</label>
+				<input type="number" id="days16" min="1" />
+
+				<button onclick="calculateBorrowingFee()">Calculate Fee</button>
+
+				<p id="result16"></p>
+			</section>
+
+			<section id="task17" class="task">
+				<h3>Task 17 - Calculate Total Book Price</h3>
+
+				<p>Calculate the total price of three selected books.</p>
+
+				<label for="price17a">First book price (€):</label>
+				<input type="number" id="price17a" min="0" step="0.01" />
+
+				<label for="price17b">Second book price (€):</label>
+				<input type="number" id="price17b" min="0" step="0.01" />
+
+				<label for="price17c">Third book price (€):</label>
+				<input type="number" id="price17c" min="0" step="0.01" />
+
+				<button onclick="calculateBookPrice()">Calculate Total</button>
+
+				<p id="result17"></p>
+			</section>
+
+			<section id="task18" class="task">
+				<h3>Task 18 - Check Book ID Palindrome</h3>
+
+				<p>Check whether a book ID is a palindrome.</p>
+
+				<label for="bookId18">Book ID:</label>
+				<input type="text" id="bookId18" />
+
+				<button onclick="checkPalindrome()">Check Palindrome</button>
+
+				<p id="result18"></p>
+			</section>
+
+			<section id="task19" class="task">
+				<h3>Task 19 - Book Return Date</h3>
+
+				<p>
+					Calculate the number of days remaining before the book return date.
+				</p>
+
+				<label for="returnDate19">Return date:</label>
+				<input type="date" id="returnDate19" />
+
+				<button onclick="calculateRemainingDays()">Calculate Days</button>
+
+				<p id="result19"></p>
+			</section>
+
+			<!-- Tasks 20-23: Input and Validation -->
+
+			<section id="task20" class="task">
+				<h3>Task 20 - Validate Membership Number</h3>
+
+				<p>Enter a library membership number containing exactly 8 digits.</p>
+
+				<button onclick="validateMembership()">Enter Membership Number</button>
+
+				<p id="result20"></p>
+			</section>
+
+			<section id="task21" class="task">
+				<h3>Task 21 - Numeric and String Inputs</h3>
+
+				<p>
+					Accept two values and perform an operation based on their data types.
+				</p>
+
+				<button onclick="checkInputTypes()">Enter Values</button>
+
+				<p id="result21"></p>
+			</section>
+
+			<section id="task22" class="task">
+				<h3>Task 22 - Validate Book Quantity</h3>
+
+				<p>Check whether the book quantity is a positive integer.</p>
+
+				<label for="quantity22">Book quantity:</label>
+				<input type="number" id="quantity22" min="1" />
+
+				<button onclick="validateQuantity()">Validate Quantity</button>
+
+				<p id="result22"></p>
+			</section>
+
+			<section id="task23" class="task">
+				<h3>Task 23 - Validate Member Email</h3>
+
+				<p>Check whether the member's email address is valid.</p>
+
+				<label for="email23">Email address:</label>
+				<input type="email" id="email23" />
+
+				<button onclick="validateEmail()">Validate Email</button>
+
+				<p id="result23"></p>
+			</section>
+			<!-- Tasks 24-26: Forms and Data Handling -->
+
+			<section id="task24" class="task">
+				<h3>Task 24 - Library Membership Registration</h3>
+
+				<p>Register a new library member.</p>
+
+				<form id="membershipForm" onsubmit="registerMember(event)">
+					<label for="memberName">Member name:</label>
+					<input type="text" id="memberName" required />
+
+					<label for="memberEmail">Email address:</label>
+					<input type="email" id="memberEmail" required />
+
+					<label for="memberPhone">Phone number:</label>
+					<input type="tel" id="memberPhone" required />
+
+					<label for="memberCategory">Membership category:</label>
+					<select id="memberCategory" required>
+						<option value="">Select category</option>
+						<option value="Student">Student</option>
+						<option value="Standard">Standard</option>
+						<option value="Premium">Premium</option>
+					</select>
+
+					<label for="registrationDate">Registration date:</label>
+					<input type="date" id="registrationDate" required />
+
+					<button type="submit" title="Submit the membership form">
+						Register Member
+					</button>
+				</form>
+
+				<p id="result24"></p>
+			</section>
+
+			<section id="task25" class="task">
+				<h3>Task 25 - Display Registered Members</h3>
+
+				<p>Display all registered library members in a table.</p>
+
+				<button onclick="displayMembers()">Display Members</button>
+
+				<p id="result25"></p>
+
+				<table>
+					<thead>
+						<tr>
+							<th>Member Name</th>
+							<th>Email</th>
+							<th>Phone Number</th>
+							<th>Category</th>
+							<th>Registration Date</th>
+						</tr>
+					</thead>
+
+					<tbody id="memberTable"></tbody>
+				</table>
+			</section>
+
+			<section id="task26" class="task">
+				<h3>Task 26 - Reset Membership Information</h3>
+
+				<p>Clear the membership form and displayed member information.</p>
+
+				<button
+					onclick="resetMembership()"
+					title="Clear the form and member records"
+				>
+					Reset Information
+				</button>
+
+				<p id="result26"></p>
+			</section>
+
+			<!-- Tasks 27-30: Objects, Time and Events -->
+
+			<section id="task27" class="task">
+				<h3>Task 27 - Book Object</h3>
+
+				<p>Create and display a book object with its properties.</p>
+
+				<button onclick="displayBookObject()">Display Book Details</button>
+
+				<div id="result27"></div>
+			</section>
+
+			<section id="task28" class="task">
+				<h3>Task 28 - Book Collection Cards</h3>
+
+				<p>Display three book objects as separate cards.</p>
+
+				<button onclick="displayBookCards()">Display Books</button>
+
+				<div id="result28" class="book-container"></div>
+			</section>
+
+			<section id="task29" class="task">
+				<h3>Task 29 - Book Borrowing Countdown</h3>
+
+				<p>Start, pause and reset a book borrowing countdown timer.</p>
+
+				<label for="seconds29">Borrowing time in seconds:</label>
+				<input type="number" id="seconds29" min="1" value="60" />
+
+				<h2 id="timer29">60 seconds</h2>
+
+				<button onclick="startTimer()" title="Start or resume countdown">
+					Start
+				</button>
+				<button onclick="pauseTimer()" title="Pause countdown">Pause</button>
+				<button onclick="resetTimer()" title="Reset countdown to 60 seconds">
+					Reset
+				</button>
+
+				<p id="result29"></p>
+			</section>
+
+			<section id="task30" class="task">
+				<h3>Task 30 - Change Book Card Colour</h3>
+
+				<p>Change the background colour of a selected book card.</p>
+
+				<div class="book-container">
+					<div class="book-card" id="book30a">
+						<h4>Atomic Habits</h4>
+						<p>James Clear</p>
+					</div>
+
+					<div class="book-card" id="book30b">
+						<h4>Deep Work</h4>
+						<p>Cal Newport</p>
+					</div>
+
+					<div class="book-card" id="book30c">
+						<h4>The Psychology of Money</h4>
+						<p>Morgan Housel</p>
+					</div>
+				</div>
+
+				<label for="selectedBook30">Select a book:</label>
+				<select id="selectedBook30">
+					<option value="book30a">Atomic Habits</option>
+					<option value="book30b">Deep Work</option>
+					<option value="book30c">The Psychology of Money</option>
+				</select>
+
+				<label for="colour30">Select a colour:</label>
+				<input type="color" id="colour30" value="#d4edda" />
+
+				<button onclick="changeBookColour()">Change Colour</button>
+
+				<p id="result30"></p>
+			</section>
+		</main>
+
+		<footer>
+			<p>Digital Library Portal | Upeka Rathnayaka</p>
+			<p>Riga Nordic University | 2026/2027</p>
+		</footer>
+
+		<script src="script.js"></script>
+	</body>
+</html>

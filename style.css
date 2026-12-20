@@ -1,0 +1,217 @@
+/* General styling */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header and navigation */
+
+header,
+footer {
+    background-color: #203864;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+nav a:hover {
+    background-color: #365785;
+}
+
+/* Main content */
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+    min-height: 70vh;
+}
+
+h2,
+h3 {
+    color: #203864;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Cards */
+
+.cards,
+.book-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card,
+.book-card {
+    flex: 1;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+/* Task navigation */
+
+.task-navigation a {
+    display: inline-block;
+    padding: 10px;
+    margin: 5px;
+    background-color: #203864;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.task-navigation a:hover {
+    background-color: #365785;
+}
+
+/* Task sections */
+
+.task {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    overflow-x: auto;
+}
+
+/* Input fields */
+
+label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+input,
+textarea,
+select {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+textarea {
+    height: 80px;
+}
+
+input[type="color"] {
+    width: 70px;
+    height: 40px;
+}
+
+/* Buttons */
+
+button,
+.button {
+    display: inline-block;
+    background-color: #203864;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+button:hover,
+.button:hover {
+    background-color: #365785;
+}
+
+/* Results */
+
+.task [id^="result"] {
+    color: #203864;
+    overflow-wrap: anywhere;
+}
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 15px;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #203864;
+    color: white;
+}
+
+/* Simple animation */
+
+main {
+    animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 600px) {
+
+    .cards,
+    .book-container {
+        flex-direction: column;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    th,
+    td {
+        padding: 5px;
+        overflow-wrap: anywhere;
+    }
+}
